@@ -1,0 +1,12 @@
+# Ignore everything in the repository
+*
+
+# Allow the .gitignore file itself
+!.gitignore
+
+# Allow specific config and documentation files
+!package.json
+!package-lock.json
+!tsconfig.json
+!README.md
+!readme.md
