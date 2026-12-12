@@ -1,13 +1,25 @@
-# Ignore everything in the repository
-*
+# Dependencies (Never upload this folder)
+node_modules/
 
-# Allow the .gitignore file itself
-!.gitignore
+# Compiled TypeScript / Production build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
 
-# Allow specific config and documentation files
-!package.json
-!package-lock.json
-!tsconfig.json
-!README.md
-!readme.md
-!src/
+# Environment variables (Keep secrets and API keys private)
+.env
+.env.local
+.env.*.local
+
+# Logs and caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
